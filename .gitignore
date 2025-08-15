@@ -2,4 +2,4 @@ __pycache__
 .venv
 metrics_test
 metrics_train
-models
+model_weights
